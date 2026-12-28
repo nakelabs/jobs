@@ -105,7 +105,7 @@ export function DomainTracks() {
     <section id="domains" className="max-w-7xl mx-auto px-6 py-24 md:py-28 border-t border-[#E5E5E5]">
       <div className="max-w-xl mb-14">
         <h2 className="text-3xl md:text-4xl font-medium tracking-[-0.015em] text-black">
-          Domains we vet for
+          Skills we vet for
         </h2>
       </div>
 
